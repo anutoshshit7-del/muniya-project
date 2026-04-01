@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Muniya 💖</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🔐 LOCK SCREEN -->
+<div id="lockScreen">
+  <h2>Enter something special 💖</h2>
+  <input type="password" id="pass" placeholder="hint: her name">
+  <button onclick="checkPass()">Enter</button>
+</div>
+
+<!-- 💖 LOADER -->
+<div id="loader">Preparing something special… 💖</div>
+
+<div class="cursor"></div>
+
+<!-- 🌌 SPACE -->
+<section id="space">
+  <h1 class="title">Somewhere in the universe… 🌌</h1>
+  <canvas id="bg"></canvas>
+</section>
+
+<!-- 📖 STORY -->
+<section id="story" class="hidden">
+
+  <div class="step fade">The first moment…</div>
+
+  <div class="card fade" data-text="You made everything feel different 💖">
+    <img src="photo1.jpg">
+  </div>
+
+  <div class="step fade">Then slowly…</div>
+
+  <div class="card fade" data-text="You became my favorite part ✨">
+    <img src="photo2.jpg">
+  </div>
+
+  <div class="step fade">Without realizing…</div>
+
+  <div class="card fade" data-text="You stayed in my thoughts ❤️">
+    <img src="photo3.jpg">
+  </div>
+
+  <div class="final fade heartbeat" id="finalSection">
+    <img src="muniya.jpg">
+    <p id="typeText"></p>
+  </div>
+
+</section>
+
+<audio id="music" src="music.mp3"></audio>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="script.js"></script>
+<script src="story.js"></script>
+
+</body>
+</html>
